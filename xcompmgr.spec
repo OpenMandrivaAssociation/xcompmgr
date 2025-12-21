@@ -6,6 +6,11 @@ Source0:	https://xorg.freedesktop.org/releases/individual/app/%{name}-%{version}
 URL:		https://xapps.freedesktop.org
 License:	MIT
 Group:		System/X11
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(xcomposite)
 BuildRequires:	pkgconfig(xfixes)
 BuildRequires:	pkgconfig(xdamage)
