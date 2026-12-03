@@ -1,9 +1,9 @@
 Name:		xcompmgr
 Version:	1.1.10
-Release:	1
+Release:	2
 Summary:	Sample X Compositing Manager
 Source0:	https://xorg.freedesktop.org/releases/individual/app/%{name}-%{version}.tar.xz
-URL:		https://xapps.freedesktop.org
+URL:		https://cgit.freedesktop.org/xorg/app/xcompmgr/
 License:	MIT
 Group:		System/X11
 BuildRequires:	autoconf
